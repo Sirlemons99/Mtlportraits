@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — MTLPortraits, Savannah GA</title>
+<meta name="description" content="Start a wedding, elopement, or portrait inquiry with MTLPortraits, fine art photography based in Savannah, Georgia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Instrument+Sans:wght@400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Primary">
+  <a href="index.html" class="wordmark">MTL<span>Portraits</span></a>
+  <ul class="nav-links">
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="collections.html">Collections</a></li>
+    <li><a href="private-viewing.html">Private Viewing</a></li>
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="portfolio.html">Portfolio</a>
+  <a href="about.html">About</a>
+  <a href="collections.html">Collections</a>
+  <a href="private-viewing.html">Private Viewing</a>
+  <a href="contact.html">Contact</a>
+  <p class="meta">Savannah, Georgia — by appointment</p>
+</div>
+
+<header class="page-hero wrap">
+  <p class="eyebrow">Contact</p>
+  <h1>Tell me about your day, and let's see if the light lines up.</h1>
+</header>
+
+<main>
+  <section class="section-tight wrap grid grid-2" style="align-items:start;">
+
+    <form class="reveal" data-inquiry-form novalidate>
+      <div class="grid grid-2">
+        <div class="field">
+          <label for="c-name">Name</label>
+          <input id="c-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
+      <div class="grid grid-2 mt-3">
+        <div class="field">
+          <label for="c-date">Date (if known)</label>
+          <input id="c-date" name="date" type="text" placeholder="e.g. October 2026">
+        </div>
+        <div class="field">
+          <label for="c-collection">Collection</label>
+          <select id="c-collection" name="collection">
+            <option value="">Not sure yet</option>
+            <option value="elopement">Elopement — The Quiet Ceremony</option>
+            <option value="wedding">Wedding — The Full Day</option>
+            <option value="portrait">Portrait &amp; Editorial — The Sitting</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+      </div>
+      <div class="field mt-3">
+        <label for="c-message">Tell me about it</label>
+        <textarea id="c-message" name="message" placeholder="Venue, guest count, the vibe you're going for — whatever you've got." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid mt-4">Send Inquiry →</button>
+      <p class="meta mt-3" data-form-status role="status"></p>
+    </form>
+
+    <div class="reveal reveal-delay-1">
+      <p class="eyebrow">Studio Details</p>
+      <ul class="spec mt-2">
+        <li><strong>Based in</strong> — Savannah, Georgia</li>
+        <li><strong>Available for</strong> — weddings, elopements, portraits, editorial</li>
+        <li><strong>Travel</strong> — Charleston, the Golden Isles, and beyond on request</li>
+        <li><strong>Typical reply time</strong> — within 2 business days</li>
+        <li><strong>Booking notice</strong> — weddings 9–12 months out; portraits, often just weeks</li>
+      </ul>
+      <div class="mt-4">
+        <p class="eyebrow">Direct</p>
+        <p class="body-text mt-1">
+          <a href="mailto:manueltheshutterbug@gmail.com" style="color:var(--brass);">manueltheshutterbug@gmail.com</a><br>
+          <a href="tel:+19126440914" style="color:var(--brass);">912.644.0914</a>
+        </p>
+      </div>
+      <div class="mt-4">
+        <p class="eyebrow">Already booked?</p>
+        <a href="private-viewing.html" class="btn btn-ghost mt-2">Go to Private Viewing →</a>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="wordmark">MTLPortraits</a>
+        <p class="body-text mt-2" style="max-width:32ch;">Engagement, portrait, and editorial photography, based in Savannah, Georgia — available for travel.</p>
+      </div>
+      <div class="footer-links">
+        <span class="eyebrow">Studio</span>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="collections.html">Collections</a>
+      </div>
+      <div class="footer-links">
+        <span class="eyebrow">Connect</span>
+        <a href="contact.html">Inquire</a>
+        <a href="private-viewing.html">Private Viewing</a>
+        <a href="mailto:manueltheshutterbug@gmail.com">manueltheshutterbug@gmail.com</a>
+        <a href="tel:+19126440914">912.644.0914</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> MTLPortraits Photography — Savannah, GA</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

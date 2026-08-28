@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private Viewing — MTLPortraits, Savannah GA</title>
+<meta name="description" content="Access your private client gallery, or book a consultation with MTLPortraits Photography, Savannah GA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Instrument+Sans:wght@400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Primary">
+  <a href="index.html" class="wordmark">MTL<span>Portraits</span></a>
+  <ul class="nav-links">
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="collections.html">Collections</a></li>
+    <li><a href="private-viewing.html" aria-current="page">Private Viewing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="portfolio.html">Portfolio</a>
+  <a href="about.html">About</a>
+  <a href="collections.html">Collections</a>
+  <a href="private-viewing.html">Private Viewing</a>
+  <a href="contact.html">Contact</a>
+  <p class="meta">Savannah, Georgia — by appointment</p>
+</div>
+
+<header class="page-hero wrap">
+  <p class="eyebrow">Private Viewing</p>
+  <h1>Your gallery, kept for you — no public feed, no algorithm.</h1>
+</header>
+
+<main>
+  <section class="section-tight wrap grid grid-2" style="align-items:start;">
+
+    <div class="reveal">
+      <p class="eyebrow">Existing Clients</p>
+      <h2 class="mt-2" style="font-size:var(--text-xl);">Enter your gallery</h2>
+      <p class="body-text mt-2">
+        Every client receives a private link and access code by email once their
+        gallery is ready. Enter your code below, or use the link directly from your
+        delivery email.
+      </p>
+      <form class="mt-4" data-gallery-form novalidate>
+        <div class="field">
+          <label for="gallery-name">Full name</label>
+          <input id="gallery-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field mt-3">
+          <label for="gallery-code">Access code</label>
+          <input id="gallery-code" name="code" type="text" autocomplete="off" placeholder="e.g. GLOAM-4471" required>
+        </div>
+        <button type="submit" class="btn btn-solid mt-4">View Gallery →</button>
+        <p class="meta mt-3" data-form-status role="status"></p>
+      </form>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <p class="eyebrow">New Here?</p>
+      <h2 class="mt-2" style="font-size:var(--text-xl);">Book a consultation</h2>
+      <p class="body-text mt-2">
+        Private viewing sessions are also how I meet new wedding and portrait clients —
+        a relaxed, half-hour call to talk through your date, your vision, and whether
+        we're a fit before anything is booked.
+      </p>
+      <ul class="spec mt-3">
+        <li>30-minute video or in-studio call</li>
+        <li>Walkthrough of full-resolution sample galleries</li>
+        <li>No obligation — most couples decide within a week</li>
+      </ul>
+      <a href="contact.html" class="btn btn-ghost mt-4">Request a Consultation →</a>
+    </div>
+
+  </section>
+
+  <section class="section text-center wrap reveal" style="max-width:40rem;">
+    <p class="eyebrow">A note on privacy</p>
+    <p class="body-text mx-auto mt-2">
+      Client galleries are never posted publicly without written permission. If you've
+      seen your photographs on this site, it's because you said yes first.
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="wordmark">MTLPortraits</a>
+        <p class="body-text mt-2" style="max-width:32ch;">Engagement, portrait, and editorial photography, based in Savannah, Georgia — available for travel.</p>
+      </div>
+      <div class="footer-links">
+        <span class="eyebrow">Studio</span>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="collections.html">Collections</a>
+      </div>
+      <div class="footer-links">
+        <span class="eyebrow">Connect</span>
+        <a href="contact.html">Inquire</a>
+        <a href="private-viewing.html">Private Viewing</a>
+        <a href="mailto:manueltheshutterbug@gmail.com">manueltheshutterbug@gmail.com</a>
+        <a href="tel:+19126440914">912.644.0914</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> MTLPortraits Photography — Savannah, GA</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
