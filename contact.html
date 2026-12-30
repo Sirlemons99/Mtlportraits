@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — MTLPortraits, Savannah GA</title>
-<meta name="description" content="Start a wedding, elopement, or portrait inquiry with MTLPortraits, fine art photography based in Savannah, Georgia.">
+<meta name="description" content="Start a lifestyle, editorial, or engagement session inquiry with MTLPortraits, fine art photography based in Savannah, Georgia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Instrument+Sans:wght@400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -42,7 +42,9 @@
 <main>
   <section class="section-tight wrap grid grid-2" style="align-items:start;">
 
-    <form class="reveal" data-inquiry-form novalidate>
+    <form class="reveal" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-inquiry-form>
+      <input type="hidden" name="form-name" value="inquiry">
+      <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
       <div class="grid grid-2">
         <div class="field">
           <label for="c-name">Name</label>
@@ -55,23 +57,44 @@
       </div>
       <div class="grid grid-2 mt-3">
         <div class="field">
+          <label for="c-phone">Phone (optional)</label>
+          <input id="c-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="c-location">Session location (optional)</label>
+          <input id="c-location" name="location" type="text" placeholder="e.g. Forsyth Park">
+        </div>
+      </div>
+      <div class="grid grid-2 mt-3">
+        <div class="field">
           <label for="c-date">Date (if known)</label>
-          <input id="c-date" name="date" type="text" placeholder="e.g. October 2026">
+          <input id="c-date" name="date" type="text" placeholder="e.g. June 2027">
         </div>
         <div class="field">
           <label for="c-collection">Collection</label>
           <select id="c-collection" name="collection">
             <option value="">Not sure yet</option>
-            <option value="elopement">Elopement — The Quiet Ceremony</option>
-            <option value="wedding">Wedding — The Full Day</option>
-            <option value="portrait">Portrait &amp; Editorial — The Sitting</option>
+            <option value="Lifestyle Portrait ($300-$450)">Lifestyle Portrait — $300–$450</option>
+            <option value="Editorial Portrait ($600-$1,000)">Editorial Portrait — $600–$1,000</option>
+            <option value="Engagement Session ($350-$550)">Engagement Session — $350–$550</option>
             <option value="other">Something else</option>
           </select>
         </div>
       </div>
       <div class="field mt-3">
+        <label for="c-source">How did you find me? (optional)</label>
+        <select id="c-source" name="source">
+          <option value="">Choose one</option>
+          <option>Instagram</option>
+          <option>Facebook</option>
+          <option>Google</option>
+          <option>Friend or referral</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field mt-3">
         <label for="c-message">Tell me about it</label>
-        <textarea id="c-message" name="message" placeholder="Venue, guest count, the vibe you're going for — whatever you've got." required></textarea>
+        <textarea id="c-message" name="message" placeholder="The occasion, who's in the photos, the vibe you're going for — whatever you've got." required></textarea>
       </div>
       <button type="submit" class="btn btn-solid mt-4">Send Inquiry →</button>
       <p class="meta mt-3" data-form-status role="status"></p>
@@ -81,10 +104,10 @@
       <p class="eyebrow">Studio Details</p>
       <ul class="spec mt-2">
         <li><strong>Based in</strong> — Savannah, Georgia</li>
-        <li><strong>Available for</strong> — weddings, elopements, portraits, editorial</li>
+        <li><strong>Available for</strong> — lifestyle, editorial, and engagement sessions</li>
         <li><strong>Travel</strong> — Charleston, the Golden Isles, and beyond on request</li>
         <li><strong>Typical reply time</strong> — within 2 business days</li>
-        <li><strong>Booking notice</strong> — weddings 9–12 months out; portraits, often just weeks</li>
+        <li><strong>Booking notice</strong> — portraits, often just weeks</li>
       </ul>
       <div class="mt-4">
         <p class="eyebrow">Direct</p>

@@ -215,21 +215,28 @@
     });
   }
 
-  /* ---- contact / inquiry form: no backend wired yet, hand off to mail client ---- */
+  /* ---- contact / inquiry form: delivered by Netlify Forms ---- */
   var inquiryForm = document.querySelector("[data-inquiry-form]");
   if (inquiryForm) {
     inquiryForm.addEventListener("submit", function (e) {
       e.preventDefault();
-      var data = new FormData(inquiryForm);
-      var lines = [];
-      data.forEach(function (value, key) {
-        if (value) lines.push(key.toUpperCase() + ": " + value);
-      });
-      var subject = encodeURIComponent("Inquiry from MTLPortraits");
-      var body = encodeURIComponent(lines.join("\n"));
-      window.location.href = "mailto:manueltheshutterbug@gmail.com?subject=" + subject + "&body=" + body;
       var status = inquiryForm.querySelector("[data-form-status]");
-      if (status) status.textContent = "Opening your mail client with this inquiry pre-filled — just hit send.";
+      var button = inquiryForm.querySelector('[type="submit"]');
+      button.disabled = true;
+      status.textContent = "Sending…";
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(inquiryForm)).toString()
+      }).then(function (res) {
+        if (!res.ok) throw new Error(res.status);
+        inquiryForm.reset();
+        status.textContent = "Thank you — your inquiry has been sent.";
+      }).catch(function () {
+        status.textContent = "Sorry, that didn't send. Please email manueltheshutterbug@gmail.com or call 912.644.0914.";
+      }).then(function () {
+        button.disabled = false;
+      });
     });
   }
 })();
